@@ -8,10 +8,6 @@
     "error": "instrument not found"
   },
   {
-    "symbol": "DUMMYHEG",
-    "error": "instrument not found"
-  },
-  {
     "symbol": "EMBASSY",
     "error": "instrument not found"
   }
